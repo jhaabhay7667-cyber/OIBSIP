@@ -15,4 +15,4 @@ elif bmi >= 25 and bmi < 30:
     print("Try to do some exercise daily.")
 else:
     print("Category: Obese")
-    print("PLease consult a doctor and take care of your health.")
+    print("Please consult a doctor and take care of your health.")
