@@ -7,7 +7,7 @@ print(f"\nYour BMI is: {bmi:.2f}")
 if bmi < 18:
     print("Category: Underweight")
     print("You should try to gain some healthy weight.")
-elif bmi >= 18 and bmi < 25:
+elif bmi >= 18.5 and bmi < 25:
     print("Category: Normal")
     print("Good! Keep it up.")
 elif bmi >= 25 and bmi < 30:
