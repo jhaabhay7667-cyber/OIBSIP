@@ -4,7 +4,7 @@ height = float(input("Enter your height in meters: "))
 bmi = weight / (height * height)
 print(f"\nYour BMI is: {bmi:.2f}")
 
-if bmi < 18:
+if bmi < 18.5:
     print("Category: Underweight")
     print("You should try to gain some healthy weight.")
 elif bmi >= 18.5 and bmi < 25:
